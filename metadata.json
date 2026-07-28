@@ -1,0 +1,6 @@
+{
+  "name": "Young Future Services",
+  "description": "Professional RO Water Purifier, CCTV, and Electrical Services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
